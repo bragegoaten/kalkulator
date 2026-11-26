@@ -4,12 +4,12 @@ print("bruk +, -, *, /, **, // og %")
 print("Skriv 'exit' for å slutte")
 
 while True:
-    gamer = input("\nEnter calculation: ")
+    gamer = input("Enter calculation: ")
     if gamer == "exit":
         break
     try:
-        answer = eval(equation)
-        print("Answer:", answer)
+        answer = eval(gamer)
+        print(gamer, "=", answer)
     except:
-        print("Invalid calculation!")
+        print("Fungerer ikke din omskjærte, nedlagte, gravsteinet, skrukkete, skummete, halvskrudde faen")
 

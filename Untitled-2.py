@@ -1,21 +1,21 @@
 
 print("Python Kalkulator")  #spurte gpt om den kunne gi meg alle commandsan til matte i python. ikke selve koden
-print("bruk +, -, *, /, **, // og %")
+print("Bruk +, -, *, /, **, // eller %")
 print("Skriv 'exit' for å slutte")
 
 while True:
-    gamer = input("\nEnter calculation: ")
+    gamer = input("\nSkriv hele regenstykket: ")
     if gamer == "exit":
         print("Ha en fin dag!")
         break
     try:
         answer = eval(gamer)
         print(gamer, "=", answer)
-        vil = input("\nvil du regne videre? ")
+        vil = input("\nVil du regne videre? ")
     except:
         print("Fungerer ikke din omskjærte, nedlagte, gravsteinet, skrukkete, skummete, halvskrudde faen!")
-    if vil == "ja":
-        gargammel = input("skriv det du vil regne: ")
+    if vil == "ja" or "Ja":
+        gargammel = input("skriv det du vil plusse på svaret: ")
         if gargammel == "exit":
             print("Ha en fin dag!")
             break
@@ -25,3 +25,9 @@ while True:
             print(answer2)
         except:
             print("funker ikke. start på nytt.")
+    if vil == "nei":
+            break
+    if vil == "barbie girl":
+        f = (open('Heyken!.txt', 'r'))
+        file_contents = f.read()
+        print(file_contents)

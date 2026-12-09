@@ -14,20 +14,23 @@ while True:
         vil = input("\nVil du regne videre? ")
     except:
         print("Fungerer ikke din omskjærte, nedlagte, gravsteinet, skrukkete, skummete, halvskrudde faen!")
-    if vil == "ja" or "Ja":
+    if vil.lower() == "ja":
         gargammel = input("skriv det du vil plusse på svaret: ")
         if gargammel == "exit":
             print("Ha en fin dag!")
             break
         try:
             gamer2 = eval(gargammel)
-            answer2 = eval(str(gamer2 + answer))
+            answer2 = (str(gamer2 + answer))
             print(answer2)
+            print("historikk:", "\n", gamer, "=", answer, "\n", gamer2, "+", answer, "=", answer2)
         except:
             print("funker ikke. start på nytt.")
-    if vil == "nei":
-            break
-    if vil == "barbie girl":
-        f = (open('Heyken!.txt', 'r'))
-        file_contents = f.read()
-        print(file_contents)
+
+    elif vil.lower() == "barbie girl":
+         with open("Heyken!.txt", "r", encoding="utf-8") as f:
+             file_contents = f.read()
+         print(file_contents)
+    elif vil.lower() == "nei":
+        print("Ha en fin dag!")
+        break  

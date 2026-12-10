@@ -20,7 +20,7 @@ while True:
         if gargammel == "exit":
             print("Ha en fin dag!")
             break
-        try:    # try/expect command gjør at du hvis if ikke funker i try så går koden til excepet
+        try:    # try/expect command gjør at hvis try fpr en error så går koden til except
             gamer2 = eval(gargammel)
             answer2 = (str(gamer2 + answer))
             print("\n", gargammel, "\nSvar =", answer2)
